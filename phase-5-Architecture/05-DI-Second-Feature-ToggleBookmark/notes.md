@@ -228,7 +228,7 @@ Before continuing, make sure you can:
 - [ ] Test the new ViewModel with fake repositories, without any DI framework.
 - [ ] Decide, with reasons, whether a new action deserves a UseCase at all.
 
-**Next learning step:** Continue Phase 5 with the next architecture topic in the roadmap — whichever it lists after DI — now that the DI graph has been proven on two features, not just one.
+**Next learning step:** [State Management](../06-State-Management/notes.md) — give feed and detail screens explicit UI state, handle loading and failures, and keep bookmark data consistent across screens.
 
 ## 9. Official references
 

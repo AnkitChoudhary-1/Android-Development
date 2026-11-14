@@ -70,7 +70,7 @@ A 16-phase path from absolute fundamentals to interview-ready, matching [`Roadma
 | 2 | Android Foundations | Activity/Intent/Manifest, app lifecycle, process management, config changes | ✅ Completed |
 | 3 | Jetpack Compose | Composables, state, side effects, lists, gestures, animations, performance | ✅ Completed |
 | 4 | Real UI Engineering | Clones of Spotify, WhatsApp, Telegram, Instagram, Google Photos, and more | 🟢 In Progress |
-| 5 | [Architecture](./phase-5-Architecture/01-Why-MVVM-Exists/notes.md) | MVVM, Repository pattern, UseCases, Clean Architecture, Hilt, navigation | 🟢 In Progress |
+| 5 | [Architecture](./phase-5-Architecture/01-Why-MVVM-Exists/notes.md) | MVVM, Repository pattern, UseCases, Clean Architecture, Hilt, state management, navigation | 🟢 In Progress |
 | 6 | Data | Room, DataStore, SQL, caching strategies, offline-first, pagination | ⚪ Planned |
 | 7 | Networking | REST, Retrofit/OkHttp, serialization, auth/JWT, multipart, WebSockets | ⚪ Planned |
 | 8 | Coroutines & Flow | Suspending functions, dispatchers, structured concurrency, cancellation | ⚪ Planned |
@@ -83,6 +83,17 @@ A 16-phase path from absolute fundamentals to interview-ready, matching [`Roadma
 | 15 | Interview Preparation | Android interview questions, LLD, machine coding, DSA, resume/GitHub prep | ⚪ Planned |
 
 Each phase builds on the last — fundamentals first, then language mastery, then framework depth, then architecture and scale.
+
+### Phase 5 — Architecture notes
+
+| Step | Notes |
+|---|---|
+| 1 | [Why MVVM Exists](./phase-5-Architecture/01-Why-MVVM-Exists/notes.md) |
+| 2 | [Repository Pattern](./phase-5-Architecture/02-Repository-Pattern/notes.md) |
+| 3 | [UseCases and Clean Architecture](./phase-5-Architecture/03-UseCases-and-Clean-Architecture/notes.md) |
+| 4 | [Wiring a UseCase into a ViewModel: Manual DI, then Hilt](./phase-5-Architecture/04-UseCase-ViewModel-DI/notes.md) |
+| 5 | [Applying DI to a Second Feature: ToggleBookmark](./phase-5-Architecture/05-DI-Second-Feature-ToggleBookmark/notes.md) |
+| 6 | [State Management](./phase-5-Architecture/06-State-Management/notes.md) |
 
 ## Repository Structure
 
