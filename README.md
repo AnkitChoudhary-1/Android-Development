@@ -25,17 +25,8 @@
 
 > **Started:** August 5, 2026
 
-This repository is a structured, ground-up curriculum covering low-level computer fundamentals, advanced Kotlin concurrency, Jetpack Compose, system design, and production-grade Android architecture — built specifically to prepare developers for technical interviews at MAANG-level and other top product companies.
+This repository is a structured, ground-up curriculum covering low-level computer fundamentals, advanced Kotlin concurrency, Jetpack Compose, system design, and production-grade Android architecture.
 
-Rather than stopping at "how to build an app," this course goes into **how things actually work under the hood**: memory layout, CPU cycles, garbage collection, reactive state management, custom UI internals, and scalable mobile architecture.
-
-## Who This Course Is For
-
-This roadmap is built for:
-
-- **Beginners** who want a structured, ground-up path into Android instead of scattered tutorials.
-- **Self-taught developers** looking to fill gaps in computer science fundamentals and low-level Android internals.
-- **Working developers** preparing for technical interviews at product-based companies, who need system design and architecture depth beyond day-to-day app work.
 
 **Prerequisites:** none beyond basic programming familiarity — Phase 0 assumes no prior computer science background and builds up from there.
 
