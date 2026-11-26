@@ -1,6 +1,4 @@
-# Android Development Course
-
-**A zero-to-hero curriculum for mastering modern Android engineering — built to prepare developers for technical interviews at top product companies.**
+# Android Development
 
 [![Android](https://img.shields.io/badge/Android-Roadmap-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AnkitChoudhary-1/Android-Development-Course)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Mastery-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/AnkitChoudhary-1/Android-Development-Course)
