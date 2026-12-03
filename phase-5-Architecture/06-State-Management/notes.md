@@ -585,7 +585,7 @@ Before continuing, make sure you can:
 - [ ] Restore a small query or post ID and rebuild data from the repository.
 - [ ] Check the important transitions with fakes and controlled coroutine execution.
 
-**Next learning step:** Navigation (Compose and XML), the next item in Phase 5's roadmap. Connect feed and detail destinations, pass a post ID, and choose the correct ViewModel owner for each screen or shared flow.
+**Next learning step:** [Navigation (Compose and XML)](../07-Navigation/notes.md). Connect feed and detail destinations, pass a post ID, and choose the correct ViewModel owner for each screen or shared flow.
 
 ## 14. Official references
 

@@ -83,6 +83,7 @@ Each phase builds on the last — fundamentals first, then language mastery, the
 | 4 | [Wiring a UseCase into a ViewModel: Manual DI, then Hilt](./phase-5-Architecture/04-UseCase-ViewModel-DI/notes.md) |
 | 5 | [Applying DI to a Second Feature: ToggleBookmark](./phase-5-Architecture/05-DI-Second-Feature-ToggleBookmark/notes.md) |
 | 6 | [State Management](./phase-5-Architecture/06-State-Management/notes.md) |
+| 7 | [Navigation (Compose and XML)](./phase-5-Architecture/07-Navigation/notes.md) |
 
 ## Repository Structure
 
