@@ -59,7 +59,7 @@ A 16-phase path from absolute fundamentals to interview-ready, matching [`Roadma
 | 2 | Android Foundations | Activity/Intent/Manifest, app lifecycle, process management, config changes | ✅ Completed |
 | 3 | Jetpack Compose | Composables, state, side effects, lists, gestures, animations, performance | ✅ Completed |
 | 4 | Real UI Engineering | Clones of Spotify, WhatsApp, Telegram, Instagram, Google Photos, and more | 🟢 In Progress |
-| 5 | [Architecture](./phase-5-Architecture/01-Why-MVVM-Exists/notes.md) | MVVM, Repository pattern, UseCases, Clean Architecture, Hilt, state management, navigation | 🟢 In Progress |
+| 5 | [Architecture](./phase-5-Architecture/01-Why-MVVM-Exists/notes.md) | MVVM, Repository pattern, UseCases, Clean Architecture, Hilt, state management, navigation, modularization | 🟢 In Progress |
 | 6 | Data | Room, DataStore, SQL, caching strategies, offline-first, pagination | ⚪ Planned |
 | 7 | Networking | REST, Retrofit/OkHttp, serialization, auth/JWT, multipart, WebSockets | ⚪ Planned |
 | 8 | Coroutines & Flow | Suspending functions, dispatchers, structured concurrency, cancellation | ⚪ Planned |
@@ -84,6 +84,7 @@ Each phase builds on the last — fundamentals first, then language mastery, the
 | 5 | [Applying DI to a Second Feature: ToggleBookmark](./phase-5-Architecture/05-DI-Second-Feature-ToggleBookmark/notes.md) |
 | 6 | [State Management](./phase-5-Architecture/06-State-Management/notes.md) |
 | 7 | [Navigation (Compose and XML)](./phase-5-Architecture/07-Navigation/notes.md) |
+| 8 | [Modularization](./phase-5-Architecture/08-Modularization/notes.md) |
 
 ## Repository Structure
 

@@ -305,4 +305,4 @@ The entry carries a small input: the post ID. When Android restores that entry, 
 - [Test navigation in Compose](https://developer.android.com/guide/navigation/testing/compose) — test clicks, destination changes, and Back with a test controller.
 - [AndroidX Hilt release notes](https://developer.android.com/jetpack/androidx/releases/hilt) — the Compose ViewModel artifact and import.
 
-[Previous: State Management](../06-State-Management/notes.md) · [Back to the course roadmap](../../README.md)
+[Previous: State Management](../06-State-Management/notes.md) · [Next: Modularization](../08-Modularization/notes.md) · [Back to the course roadmap](../../README.md)
