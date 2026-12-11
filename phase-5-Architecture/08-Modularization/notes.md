@@ -229,7 +229,7 @@ No. It still belongs to that detail back stack entry because `hiltViewModel(entr
 
 > **Interview checkpoint:** I split code where a module can own a coherent responsibility. I decide who can depend on whom, keep public APIs small, and assemble concrete implementations in the app. I verify the split through the compile classpath and by checking that users can still complete the same flow.
 
-**Next learning step:** Scalable App Structure, the next topic on the [roadmap](../../Roadmap.png). Plan how this pattern grows when the app has several features.
+**Next learning step:** [Scalable App Structure](../09-Scalable-App-Structure/notes.md). Add a Bookmarks feature and connect it to the existing posts flow.
 
 ## 9. Official references
 
