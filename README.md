@@ -60,7 +60,7 @@ A 16-phase path from absolute fundamentals to interview-ready, matching [`Roadma
 | 3 | Jetpack Compose | Composables, state, side effects, lists, gestures, animations, performance | ✅ Completed |
 | 4 | Real UI Engineering | Clones of Spotify, WhatsApp, Telegram, Instagram, Google Photos, and more | 🟢 In Progress |
 | 5 | [Architecture](./phase-5-Architecture/01-Why-MVVM-Exists/notes.md) | MVVM, Repository pattern, UseCases, Clean Architecture, Hilt, state management, navigation, modularization, scalable app structure | ✅ Completed |
-| 6 | Data | Room, DataStore, SQL, caching strategies, offline-first, pagination | ⚪ Planned |
+| 6 | [Data](./phase-6-Data/01-Local-Persistence-and-SQL-Foundations/notes.md) | Room, DataStore, SQL, caching strategies, offline-first, pagination | 🟢 In Progress |
 | 7 | Networking | REST, Retrofit/OkHttp, serialization, auth/JWT, multipart, WebSockets | ⚪ Planned |
 | 8 | Coroutines & Flow | Suspending functions, dispatchers, structured concurrency, cancellation | ⚪ Planned |
 | 9 | Performance | Memory leaks, recomposition, jank, profilers, baseline profiles | ⚪ Planned |
@@ -86,6 +86,12 @@ Each phase builds on the last — fundamentals first, then language mastery, the
 | 7 | [Navigation (Compose and XML)](./phase-5-Architecture/07-Navigation/notes.md) |
 | 8 | [Modularization](./phase-5-Architecture/08-Modularization/notes.md) |
 | 9 | [Scalable App Structure](./phase-5-Architecture/09-Scalable-App-Structure/notes.md) |
+
+### Phase 6 — Data notes
+
+| Step | Notes |
+|---|---|
+| 1 | [Local Persistence and SQL Foundations](./phase-6-Data/01-Local-Persistence-and-SQL-Foundations/notes.md) |
 
 ## Repository Structure
 
