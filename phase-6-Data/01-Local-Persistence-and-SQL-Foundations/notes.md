@@ -257,7 +257,7 @@ When `:data:posts` moves from an in-memory `MutableStateFlow<List<Post>>` to SQL
 **Sample 60-second answer:**
 > "On Android, I choose local storage by data shape: DataStore for small key-value or typed preferences via `Flow`, Room/SQLite for structured or queryable collections, and app-private files for large binary media with paths stored in the database. SQLite runs embedded in-process with WAL mode and ACID transactions, so we keep writes short, index foreign keys and common filter columns, and run all I/O off the main thread. In clean architecture, database entities and DAOs stay encapsulated inside the data module and map to domain models behind the repository interface, so ViewModels and Compose screens remain completely unaware of the storage engine."
 
-**Checkpoint before Topic 2 (Room):**
+**Checkpoint before [Topic 2 (Room Database)](../02-Room-Database/notes.md):**
 - You can explain when to pick DataStore vs. Room vs. Files.
 - You can write `CREATE TABLE`, `SELECT ... JOIN ... WHERE ... ORDER BY ... LIMIT`, `UPDATE`, `DELETE`, and `ON CONFLICT DO UPDATE`.
 - You understand why indexes and transactions matter for mobile performance.
@@ -270,3 +270,5 @@ When `:data:posts` moves from an in-memory `MutableStateFlow<List<Post>>` to SQL
 - [DataStore documentation](https://developer.android.com/topic/libraries/architecture/datastore)
 - [Save data in a local database using Room](https://developer.android.com/training/data-storage/room)
 - [SQLite language documentation](https://www.sqlite.org/lang.html)
+
+[Next: Room Database](../02-Room-Database/notes.md) · [Back to the course roadmap](../../README.md)

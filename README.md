@@ -92,6 +92,7 @@ Each phase builds on the last — fundamentals first, then language mastery, the
 | Step | Notes |
 |---|---|
 | 1 | [Local Persistence and SQL Foundations](./phase-6-Data/01-Local-Persistence-and-SQL-Foundations/notes.md) |
+| 2 | [Room Database](./phase-6-Data/02-Room-Database/notes.md) |
 
 ## Repository Structure
 
