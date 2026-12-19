@@ -708,7 +708,7 @@ Use an explicit `JOIN` DTO when you only need a subset of columns (for example, 
 **Sample 60-second answer:**
 > "Room is Jetpack's compile-time abstraction over SQLite. Using KSP, it verifies SQL queries against `@Entity` schemas at build time, generates cursor mapping boilerplate, enforces off-main-thread execution, and exposes reactive `Flow` queries powered by a table-level `InvalidationTracker`. In modular apps, I keep `@Entity`, `@Dao`, and a `@Singleton` `RoomDatabase` internal to the data module, mapping rows to domain models inside the repository so features stay storage-agnostic. For syncing remote data without clobbering local state or triggering `ON DELETE CASCADE`, I avoid `OnConflictStrategy.REPLACE` in favor of `@Upsert`, partial `@Update`, or separating local user flags into their own table. Finally, I always enable `exportSchema = true`, write explicit auto or manual migrations instead of destructive fallbacks for user data, and verify both DAOs and migrations with in-memory tests and `MigrationTestHelper`."
 
-**Checkpoint before Topic 3 (DataStore & Proto DataStore):**
+**Checkpoint before [Topic 3 (DataStore & Proto DataStore)](../03-DataStore-and-Proto-DataStore/notes.md):**
 - You can define normalized `@Entity` classes with foreign keys and indexes, and map them to domain models behind `PostRepository`.
 - You understand why `@Transaction` is required for `@Relation`, why `REPLACE` is dangerous with local flags/cascades, and when to use `.distinctUntilChanged()` on Room `Flow`s.
 - You can evolve a Room schema safely using exported schemas, `@AutoMigration`, manual `Migration`, and `MigrationTestHelper`.
@@ -723,4 +723,4 @@ Use an explicit `JOIN` DTO when you only need a subset of columns (for example, 
 - [Migrate your Room database](https://developer.android.com/training/data-storage/room/migrating-db-versions) — exported schemas, auto-migrations, manual migrations, and `MigrationTestHelper`.
 - [Test and debug your database](https://developer.android.com/training/data-storage/room/testing-db) — in-memory database testing patterns.
 
-[Previous: Local Persistence and SQL Foundations](../01-Local-Persistence-and-SQL-Foundations/notes.md) · [Back to the course roadmap](../../README.md)
+[Previous: Local Persistence and SQL Foundations](../01-Local-Persistence-and-SQL-Foundations/notes.md) · [Next: DataStore and Proto DataStore](../03-DataStore-and-Proto-DataStore/notes.md) · [Back to the course roadmap](../../README.md)
