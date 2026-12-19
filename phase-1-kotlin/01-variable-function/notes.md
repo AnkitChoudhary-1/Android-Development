@@ -1,6 +1,6 @@
 # 🚀 Complete Guide to Variables and Functions in Kotlin
 
-![Variables and Functions](./var%20and%20fun.png)
+![Variables and Functions](./var-and-fun.png)
 
 ---
 

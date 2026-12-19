@@ -1,6 +1,6 @@
 # 🚀 How Android Launches an App — Complete Step-by-Step Guide
 
-![How Android Launches Apps](./how%20android%20launches%20apps.png)
+![How Android Launches Apps](./how-android-launches-apps.png)
 
 ---
 

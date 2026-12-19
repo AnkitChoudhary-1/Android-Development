@@ -1,6 +1,6 @@
 # 📱 How Android Works Under the Hood — Complete Guide
 
-![How Android Works](./how%20android%20works.png)
+![How Android Works](./how-android-works.png)
 
 ---
 

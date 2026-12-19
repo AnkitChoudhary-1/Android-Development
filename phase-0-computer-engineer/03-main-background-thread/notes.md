@@ -1,6 +1,6 @@
 # ⚡ Complete Guide to Main Thread and Background Thread in Android
 
-![Main Thread and Background Thread](./main%20thread%20and%20background%20thread.png)
+![Main Thread and Background Thread](./main-thread-and-background-thread.png)
 
 ---
 

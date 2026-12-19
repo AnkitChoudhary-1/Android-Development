@@ -1,6 +1,6 @@
 # 🛡️ Complete Guide to Null Safety in Kotlin
 
-![Null Safety](./nulsafety.png)
+![Null Safety](./null-safety.png)
 
 ---
 

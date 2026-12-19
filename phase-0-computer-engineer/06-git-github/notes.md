@@ -1,6 +1,6 @@
 # 🐙 Complete Guide to Git and GitHub for Android Developers
 
-![Git and GitHub](./git%20github.png)
+![Git and GitHub](./git-github.png)
 
 ---
 

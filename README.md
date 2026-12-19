@@ -1,8 +1,8 @@
 # Android Development
 
-[![Android](https://img.shields.io/badge/Android-Roadmap-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AnkitChoudhary-1/Android-Development-Course)
-[![Kotlin](https://img.shields.io/badge/Kotlin-Mastery-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/AnkitChoudhary-1/Android-Development-Course)
-[![Status](https://img.shields.io/badge/Status-In%20Progress-FF4500?style=for-the-badge)](https://github.com/AnkitChoudhary-1/Android-Development-Course)
+[![Android](https://img.shields.io/badge/Android-Roadmap-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AnkitChoudhary-1/Android-Development)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Mastery-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/AnkitChoudhary-1/Android-Development)
+[![Status](https://img.shields.io/badge/Status-In%20Progress-FF4500?style=for-the-badge)](https://github.com/AnkitChoudhary-1/Android-Development)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](#license)
 
 ---
@@ -10,7 +10,6 @@
 ## Table of Contents
 
 - [Overview](#overview)
-- [Who This Course Is For](#who-this-course-is-for)
 - [Why This Course](#why-this-course)
 - [Roadmap](#roadmap)
 - [Repository Structure](#repository-structure)
@@ -96,23 +95,28 @@ Each phase builds on the last — fundamentals first, then language mastery, the
 
 ## Repository Structure
 
-```
-Android-Development-Course/
+```text
+Android-Development/
+├── LICENSE
 ├── README.md
 ├── Roadmap.png
-├── phase-0-computer-engineer/
-│   ├── notes.md
-│   └── Computer Fundamentals.png
-└── ...                          # phases 1–15, added as the course progresses
+├── phase-0-computer-engineer/     # 7 topics (notes + diagrams)
+├── phase-1-kotlin/                # 8 topics (notes + diagrams + Kotlin projects)
+├── phase-2-Android-Foundation/    # 6 topics (notes + diagrams)
+├── phase-3-jetpack-compose/       # 8 topics (notes + diagrams)
+├── phase-4-Real-UI-Engineering/   # Spotify, WhatsApp, Telegram, Instagram UI clones
+├── phase-5-Architecture/          # 9 topics (MVVM, Clean Architecture, DI, modularization)
+├── phase-6-Data/                  # Room, DataStore, SQL, caching, offline-first, pagination
+└── ...                            # Phases 7–15, added as the course progresses
 ```
 
-Each phase folder contains topic notes and supporting diagrams for that stage of the roadmap.
+Each phase folder contains numbered topic folders with notes, code examples, and supporting diagrams for that stage of the roadmap.
 
 ## How to Use This Repo
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/AnkitChoudhary-1/Android-Development-Course.git
+   git clone https://github.com/AnkitChoudhary-1/Android-Development.git
    ```
 2. **Start at Phase 0** — even if you already know some Android, the fundamentals phases fill in the gaps most tutorials skip.
 3. **Work through each phase in order.** The curriculum is cumulative — later phases assume the concepts from earlier ones.
@@ -126,7 +130,7 @@ Each phase folder contains topic notes and supporting diagrams for that stage of
 
 This is primarily a personal learning-in-public project, but feedback, corrections, and suggestions are welcome:
 
-- Found an error or outdated info? Open an [issue](https://github.com/AnkitChoudhary-1/Android-Development-Course/issues).
+- Found an error or outdated info? Open an [issue](https://github.com/AnkitChoudhary-1/Android-Development/issues).
 - Have a suggestion for a topic or resource? Issues and discussions are the best place to raise it.
 
 ## License
